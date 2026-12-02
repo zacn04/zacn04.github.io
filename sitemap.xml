@@ -2,11 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://zacburton.com/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://zacburton.com/tabular_rl.html</loc>
-    <lastmod>2026-03-15</lastmod>
+    <loc>https://zacburton.com/research/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://zacburton.com/projects/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://zacburton.com/teaching/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://zacburton.com/journey/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://zacburton.com/lean_diversity.pdf</loc>

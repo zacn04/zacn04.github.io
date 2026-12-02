@@ -1,13 +1,16 @@
 # Zachary Burton
 
-> Zachary Burton is a research engineer (Member of Technical Staff) at Pramaana Labs, building the verification layer for high-stakes AI. He works on post-training language models for autoformalization and formal reasoning, and on the benchmarks and evaluation infrastructure around them. He graduated from MIT in February 2026 with a degree in Mathematics (Course 18) and previously worked as a machine learning engineer at Meta on Facebook Reels relevance. His research investigates what LLMs can and can't do in mathematics (AI4Math), including formal theorem proving in Lean. Born in NYC, raised in the UK, based in Brooklyn.
+> Zachary Burton is a research engineer (Member of Technical Staff) at Pramaana Labs, working on formal verification for real-world applications. He works on post-training language models for autoformalization and formal reasoning, and on the benchmarks and evaluation infrastructure around them. He graduated from MIT in February 2026 with a degree in Mathematics (Course 18) and previously worked as a machine learning engineer at Meta on Facebook Reels relevance. His research investigates what LLMs can and can't do in mathematics (AI4Math), including formal theorem proving in Lean. Born in NYC, raised in the UK, based in Brooklyn.
+
+## Markdown versions of the site
+
+- [Home](https://zacburton.com/index.md), [Research](https://zacburton.com/research.md), [Projects](https://zacburton.com/projects.md), [Teaching and talks](https://zacburton.com/teaching.md)
 
 ## Research
 
-- [Inference-Time Diversity in RL-Trained Lean Theorem Provers: A Diagnostic Study](https://arxiv.org/abs/2601.16172): ICML 2026 AI4Math Workshop (poster), first author. Shows RL-trained Lean provers mode-collapse at inference time; a fixed schedule of tactic skeletons breaks the plateau. [PDF](https://zacburton.com/lean_diversity.pdf), [code](https://github.com/zacn04/icml_hints_for_provers)
+- [Inference-Time Diversity in RL-Trained Lean Theorem Provers: A Diagnostic Study](https://arxiv.org/abs/2601.16172): ICML 2026 AI4Math Workshop (poster), sole author. Shows RL-trained Lean provers mode-collapse at inference time; a fixed schedule of tactic skeletons breaks the plateau. [PDF](https://zacburton.com/lean_diversity.pdf), [code](https://github.com/zacn04/icml_hints_for_provers)
 - [QEDBench: Quantifying the Alignment Gap in Automated Evaluation of University-Level Mathematical Proofs](https://openreview.net/pdf?id=Rh7mc7FdGN): ICML 2026 main conference (poster), coauthor; PhD-level expert evaluator.
 - Negative Transfer is the Default: Visual Reasoning to Math on Qwen2.5-VL-7B: pre-registered study (2026) finding that visual-reasoning post-training hurts math performance.
-- [When Does Tabular RL Actually Break?](https://zacburton.com/tabular_rl.html): blog post (2025) on representation bottlenecks for RL in symbolic algebra.
 - [Poissonization-Based Collision Threshold Derivation for Random Walks on Lattices](https://arxiv.org/abs/2505.02973): expository preprint (2025) on collision thresholds for random walks on lattices.
 
 ## Projects
@@ -16,12 +19,16 @@
 - [PIEFACE](https://pieface.ai): live RLHF platform for interactive policy personalization.
 - [zOS](https://github.com/zacn04/zOS): local LLM self-training loop (Rust & Tauri).
 - [Education Despite AI](https://sites.mit.edu/edudespiteai/): 24.134 Experiential Ethics final project with Ana Mata-Payerro (2025); a guide for instructors on designing courses when students can use AI.
-- Formal Complexity Science: Lean 4 formalization of classical NP-completeness reductions.
+
+## Community and programs
+
+- Anthropic Cyber Verification Program (CVP): program participant.
+- [NYC Lean](https://lean.nyc): community member.
+- MIT Educational Council: member.
 
 ## Other research experience
 
-- Undergraduate Researcher, MIT CSAIL (Fall 2024 to Fall 2025): RL-guided search over symbolic gadget constructions for complexity-theoretic reductions.
-- Math Expert Evaluator, QEDBench, Yale University (Fall 2025).
+- Undergraduate Researcher, MIT CSAIL (Nov 2024 to Aug 2025): RL-guided search over symbolic gadget constructions for complexity-theoretic reductions.
 - Seminar speaker, MIT 18.604 Probability on Trees and Networks (Spring 2025).
 - Research Intern, Centre for Frontier AI Research (CFAR), Singapore (Summer 2023).
 
@@ -31,7 +38,7 @@
 - Student Representative, MIT Mathematics Department Visiting Committee Panel (Spring 2025)
 - Grader, MIT 18.600 Probability and Random Variables (Spring 2025)
 - Mentor, MIT 18.100A Real Analysis (Fall 2024)
-- Undergraduate Teaching Assistant, MIT 6.0001 Introduction to Programming (Fall 2024)
+- Undergraduate Teaching Assistant, MIT 6.100A/B/L Introduction to Programming (Fall 2024)
 - Proposed a personalised online learning platform for MIT's introductory maths classes (Eloranta Fellowship proposal)
 
 ## Honors
@@ -47,4 +54,6 @@
 - Email: zacnburton@gmail.com
 - [GitHub](https://github.com/zacn04)
 - [LinkedIn](https://linkedin.com/in/zac-burton)
+- [Google Scholar](https://scholar.google.com/citations?user=oE3I1MoAAAAJ)
+- [X](https://x.com/zacburtonx)
 - [Website](https://zacburton.com/)

@@ -1,5 +1,35 @@
-# All crawlers, including AI/LLM crawlers, are welcome.
+# Everything is public and welcome to be crawled, indexed, and cited.
+# Search and answer-engine crawlers are listed explicitly so the intent is unambiguous.
+
 User-agent: *
+Allow: /
+
+# Google (Search and AI Overviews use Googlebot; Google-Extended only governs Gemini training/grounding)
+User-agent: Googlebot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+# OpenAI (ChatGPT Search, user-initiated browsing, training)
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: GPTBot
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic (Claude search, user-initiated fetches, training)
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: ClaudeBot
 Allow: /
 
 Sitemap: https://zacburton.com/sitemap.xml

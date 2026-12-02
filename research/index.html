@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research &amp; Publications | Zachary Burton</title>
+  <meta name="author" content="Zachary Burton">
+  <meta name="description" content="Papers and research by Zachary Burton: Lean theorem prover diversity (ICML 2026 AI4Math Workshop), QEDBench (ICML 2026), negative transfer in visual-to-math post-training, and a random-walk preprint.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://zacburton.com/research/">
+  <link rel="alternate" type="text/markdown" href="https://zacburton.com/research.md" title="Markdown version">
+  <link rel="icon" href="/images/favicon.ico" sizes="any">
+  <link rel="icon" href="/images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:title" content="Research &amp; Publications | Zachary Burton">
+  <meta property="og:description" content="Papers and research by Zachary Burton: Lean theorem prover diversity (ICML 2026 AI4Math Workshop), QEDBench (ICML 2026), negative transfer in visual-to-math post-training, and a random-walk preprint.">
+  <meta property="og:url" content="https://zacburton.com/research/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zachary Burton">
+  <meta property="og:image" content="https://zacburton.com/images/profile.jpeg">
+  <meta property="og:image:alt" content="Photo of Zachary Burton">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Research &amp; Publications | Zachary Burton">
+  <meta name="twitter:description" content="Papers and research by Zachary Burton: Lean theorem prover diversity (ICML 2026 AI4Math Workshop), QEDBench (ICML 2026), negative transfer in visual-to-math post-training, and a random-walk preprint.">
+  <meta name="twitter:image" content="https://zacburton.com/images/profile.jpeg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "url": "https://zacburton.com/research/",
+  "name": "Research & Publications",
+  "about": {
+    "@id": "https://zacburton.com/#person"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "ScholarlyArticle",
+          "name": "Inference-Time Diversity in RL-Trained Lean Theorem Provers: A Diagnostic Study",
+          "url": "https://arxiv.org/abs/2601.16172",
+          "sameAs": "https://arxiv.org/abs/2601.16172",
+          "datePublished": "2026-01",
+          "author": {
+            "@id": "https://zacburton.com/#person"
+          },
+          "isPartOf": {
+            "@type": "Event",
+            "name": "ICML 2026 AI for Math Workshop"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "ScholarlyArticle",
+          "name": "QEDBench: Quantifying the Alignment Gap in Automated Evaluation of University-Level Mathematical Proofs",
+          "url": "https://openreview.net/pdf?id=Rh7mc7FdGN",
+          "contributor": {
+            "@id": "https://zacburton.com/#person"
+          },
+          "isPartOf": {
+            "@type": "Event",
+            "name": "ICML 2026"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "ScholarlyArticle",
+          "name": "Poissonization-Based Collision Threshold Derivation for Random Walks on Lattices",
+          "url": "https://arxiv.org/abs/2505.02973",
+          "datePublished": "2025-05",
+          "author": {
+            "@id": "https://zacburton.com/#person"
+          }
+        }
+      }
+    ]
+  }
+}
+</script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <p class="site"><a href="/">Zachary Burton</a></p>
+  <nav aria-label="Site">
+    <p>
+      <a href="/">Home</a> ·
+      <a href="/research/" aria-current="page">Research</a> ·
+      <a href="/projects/">Projects</a> ·
+      <a href="/teaching/">Teaching &amp; talks</a> ·
+      <a href="/journey/">Journey</a>
+    </p>
+  </nav>
+</header>
+<main>
+<section>
+  <h1>Research &amp; Publications</h1>
+  <ul>
+    <li>
+      <cite>Inference-Time Diversity in RL-Trained Lean Theorem Provers: A Diagnostic Study.</cite>
+      <span class="venue">ICML 2026 AI4Math Workshop (poster), sole author.</span>
+      [<a href="https://arxiv.org/abs/2601.16172">arXiv</a>,
+      <a href="https://zacburton.com/lean_diversity.pdf">pdf</a>,
+      <a href="https://icml.cc/virtual/2026/82534">poster</a>,
+      <a href="https://github.com/zacn04/icml_hints_for_provers">code</a>]<br>
+      RL-trained Lean provers mode-collapse at inference time, and a fixed schedule of tactic skeletons breaks the plateau.
+      On miniF2F-test, doubling DeepSeek-Prover-V1.5-RL's sampling budget from k=32 to k=64 solves zero additional theorems. A fixed schedule of 15 tactic skeletons adds +12.3 ± 4.2 theorems across 3 seeds, and a controlled ablation shows the gain comes from tactic structure, not prompt diversity.
+    </li>
+    <li>
+      <cite>QEDBench: Quantifying the Alignment Gap in Automated Evaluation of University-Level Mathematical Proofs.</cite>
+      <span class="venue">ICML 2026 main conference (poster), coauthor.</span>
+      [<a href="https://openreview.net/pdf?id=Rh7mc7FdGN">paper</a>,
+      <a href="https://icml.cc/virtual/2026/poster/63067">poster</a>]<br>
+      Multi-institution benchmark measuring alignment between LLM judges and human experts on university-level mathematical proofs. I was a PhD-level expert evaluator (Yale University, Fall 2025), providing gold-standard correctness judgments and error taxonomies for LLM-generated proofs in probability, algorithms, and discrete mathematics.
+    </li>
+    <li>
+      <cite>Negative Transfer is the Default: Visual Reasoning to Math on Qwen2.5-VL-7B.</cite>
+      <span class="venue">Research study, 2026.</span><br>
+      A pre-registered test of whether post-training on abstract visual reasoning (Raven's matrices) improves math.
+      Eight matched-eval SFT and GRPO conditions were all negative on MATH-500 (base 66.8% → 44.0–61.6%); the damage traces to completion compression rather than format failure. Extended to from-scratch 162M pretraining, where a 1% formal-language (Dyck) warm-up cut tokens-to-threshold on compositional algebra by 12.3% against a scrambled control (3/3 seeds).
+    </li>
+    <li>
+      <cite>Poissonization-Based Collision Threshold Derivation for Random Walks on Lattices.</cite>
+      <span class="venue">Preprint, 2025.</span>
+      [<a href="https://arxiv.org/abs/2505.02973">arXiv</a>]<br>
+      An expository derivation using Poissonization and Laplace asymptotics to analyze random walks on lattices.
+    </li>
+  </ul>
+
+  <h2>Other research experience</h2>
+  <ul>
+    <li>Undergraduate Researcher, MIT CSAIL (Nov 2024 – Aug 2025): reinforcement-learning-guided search over symbolic gadget constructions for complexity-theoretic reductions in PSPACE and NL.</li>
+    <li>Seminar speaker, MIT 18.604 Probability on Trees and Networks (Spring 2025): Thomson's principle, effective resistance and random walk transience; isoperimetric inequalities on graphs and return probabilities.</li>
+    <li>Research Intern, Centre for Frontier AI Research (CFAR), Singapore (Summer 2023): deep RL agents for grid-world tasks, funded by the Singapore International Pre-Graduate Award.</li>
+  </ul>
+
+  <h2>Service</h2>
+  <ul>
+    <li>Reviewer, ICML AI4Math Workshop (2025, 2026)</li>
+    <li>Student Representative, MIT Mathematics Department Visiting Committee Panel (Spring 2025)</li>
+  </ul>
+</section>
+</main>
+</body>
+</html>
