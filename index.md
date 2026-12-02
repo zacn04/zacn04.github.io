@@ -24,7 +24,7 @@ Ranking experiments for Facebook Reels.
 
 **Meta**  
 Software Engineer Intern · Summer 2025  
-Refactored a copyright enforcement pipeline.
+Refactored the copyright enforcement pipeline.
 
 ## Community & Programs
 
