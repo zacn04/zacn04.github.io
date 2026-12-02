@@ -20,10 +20,11 @@ Post-training models for autoformalization, and building their evaluation infras
 
 **Meta**  
 Machine Learning Engineer · Feb 2026 – Aug 2026  
-Ranking experiments and data infrastructure for Facebook Reels.
+Ranking experiments for Facebook Reels.
 
 **Meta**  
-Software Engineer Intern · Summer 2025
+Software Engineer Intern · Summer 2025  
+Refactored a copyright enforcement pipeline.
 
 ## Community & Programs
 
