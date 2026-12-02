@@ -14,8 +14,16 @@ My research investigates what LLMs can and can't do in mathematics, and uses tho
 
 ## Professional Experience
 
-- **Research Engineer (Member of Technical Staff)**, [Pramaana Labs](https://pramaanalabs.ai), Sep 2026 – present. Post-training models for autoformalization, and building their evaluation infrastructure.
-- **Machine Learning Engineer**, Meta, Feb 2026 – Aug 2026. Ranking experiments and data infrastructure for Facebook Reels. Software Engineer Intern, summer 2025.
+**[Pramaana Labs](https://pramaanalabs.ai)**  
+Research Engineer (Member of Technical Staff) · Sep 2026 – present  
+Post-training models for autoformalization, and building their evaluation infrastructure.
+
+**Meta**  
+Machine Learning Engineer · Feb 2026 – Aug 2026  
+Ranking experiments and data infrastructure for Facebook Reels.
+
+**Meta**  
+Software Engineer Intern · Summer 2025
 
 ## Community & Programs
 
