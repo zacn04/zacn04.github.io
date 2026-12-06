@@ -20,5 +20,15 @@
 - Reviewer, ICML AI4Math Workshop (2025, 2026)
 - Student Representative, MIT Mathematics Department Visiting Committee Panel (Spring 2025)
 
+## Erdős number
+
+My Erdős number is 3, via **Zachary Burton → Ji Zeng → Fan Chung → Paul Erdős**:
+
+- Zachary Burton and Ji Zeng, *QEDBench: Quantifying the Alignment Gap in Automated Evaluation of University-Level Mathematical Proofs* ([ICML 2026, PMLR 306](https://proceedings.mlr.press/v306/gonzalez26a.html)).
+- Ji Zeng and Fan Chung, *Forest formulas of discrete Green's functions* ([Journal of Graph Theory, 2023](https://arxiv.org/abs/2109.01324)).
+- Fan Chung and Paul Erdős, *On unavoidable graphs* (Combinatorica, 1983).
+
+Also 3 via János Pach (*A Purely Geometric Variant of the Gale–Berlekamp Switching Game*, EUROCOMB 2025).
+
 ---
 Canonical page: https://zacburton.com/research/
