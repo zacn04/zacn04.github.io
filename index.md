@@ -6,7 +6,7 @@
 
 I am a research engineer (Member of Technical Staff) at [Pramaana Labs](https://pramaanalabs.ai), working on formal verification for real-world applications. I [graduated from MIT](https://credentials.mit.edu/certificate/4693a429770455bb940c4d2f6770eeb1), Course 18 (Mathematics), in February 2026. I was born in NYC, raised in the UK, and am based in Brooklyn.
 
-My research investigates what LLMs can and can't do in mathematics, and uses those findings to push them toward mathematical superintelligence. My [Erdős number](https://zacburton.com/research/#erdos-number) is 3.
+My research investigates what LLMs can and can't do in mathematics, and uses those findings to push them toward mathematical superintelligence.
 
 **Currently exploring:** [OpenAI's 9/4 matrix multiplication result](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md), autoformalization, LLM post-training, and reasoning benchmarks and evals.
 
