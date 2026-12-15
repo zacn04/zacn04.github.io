@@ -55,8 +55,38 @@
 </header>
   <main>
     <h1>Journey</h1>
-    <p>A few mathematical observations, connections, and personal milestones worth keeping. I'll add things here when something feels worth sharing.</p>
-    <p class="note">No entries yet.</p>
+    <p>A few mathematical observations, connections, and personal milestones worth keeping.</p>
+
+    <article aria-labelledby="prime-grid-covering">
+      <h2 id="prime-grid-covering">How much of the unit interval survives?</h2>
+      <p class="note"><time datetime="2026-12-14">December 14, 2026</time></p>
+      <p>
+        <a href="https://arxiv.org/pdf/2502.08335#page=9">Remark 4.1 in a paper by Hauke and Kowalski</a> got me thinking about this experiment.
+        For each prime <var>p</var>, pick a point uniformly at random from 0, 1/<var>p</var>, …, (<var>p</var>&nbsp;−&nbsp;1)/<var>p</var>.
+        Make these choices independently and keep them fixed.
+        Now for each prime <var>Q</var>&nbsp;&lt;&nbsp;<var>p</var>&nbsp;≤&nbsp;<var>Q</var><sup>2</sup>, cut out an interval of radius 1/(2<var>p</var>) around its point.
+      </p>
+      <p>
+        As <var>Q</var> grows, the length left in [0, 1] tends to <strong>one half</strong> almost surely.
+      </p>
+      <p>
+        The grid includes 0 but stops short of 1.
+        The <var>p</var> possible cuts meet only at their endpoints, leaving a strip of length 1/(2<var>p</var>) at the right edge.
+        Every smaller prime misses that strip too.
+        So if we cut in increasing order and <var>F</var> is the length left just before <var>p</var>, the next cut removes
+        <var>F</var>/<var>p</var>&nbsp;−&nbsp;1/(2<var>p</var><sup>2</sup>) on average.
+      </p>
+      <p>
+        More generally, fix <var>c</var>&nbsp;&gt;&nbsp;0 and use radius <var>c</var>/<var>p</var> for <var>Q</var>&nbsp;&lt;&nbsp;<var>p</var>&nbsp;≤&nbsp;<var>R</var>.
+        Almost surely, the uncovered length is asymptotic to
+        (log&nbsp;<var>Q</var>&nbsp;/&nbsp;log&nbsp;<var>R</var>)<sup>2<var>c</var></sup> as <var>Q</var>&nbsp;→&nbsp;∞, uniformly over all <var>R</var>&nbsp;≥&nbsp;<var>Q</var>.
+        That means you can choose <var>R</var> after seeing all the random points.
+      </p>
+      <p>
+        <a href="https://github.com/zacn04/prime-grid-covering/blob/main/paper/prime_covering_draft.pdf">Draft (PDF)</a> ·
+        <a href="https://github.com/zacn04/prime-grid-covering">Formal proof in Lean 4</a>
+      </p>
+    </article>
   </main>
 </body>
 </html>
